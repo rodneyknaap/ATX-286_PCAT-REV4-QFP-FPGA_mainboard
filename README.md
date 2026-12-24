@@ -1,3 +1,14 @@
+# Progress update december 2026: 80286 executing the ROM, now achieved MR BIOS POST code 0F!  
+
+![POST_0F](REV4_QFP_POST_0F.jpg)  
+It's good news for our FPGA PC/AT project: thanks to the new REV3E sequential System control implemented in verilog, the 80286 is now running the BIOS code and performing INIT and POST selftests on the REV4 QFP mainboard.  
+
+Presently I am debugging PC/AT interrupt and realtime clock/CMOS functionality.  
+I have started doing scope measurements using my cheap LCD oscilloscope to help debug the HDL core AT controller functions.  
+Hopefully I can assemble a fully working combination of projects that will enable me to achieve a full INIT and pass all the POST tests soon.  
+More news and further details on the work in progress can be found on the project forum/blog: https://knaapic.nl/phpBB3/viewtopic.php?t=1&start=40  
+
+
 # 286 PC/AT QFP FPGA ATX mainboard revision 4  
 ![development phase 3](REV4_QFP_TOP_PHASE_3.jpg)  
 
