@@ -1,4 +1,12 @@
-# Progress update december 2026: 80286 executing the ROM, now achieved MR BIOS POST code 0F!  
+# Progress update december 2026: Full POST now passed, booting into DOS!  
+  
+![FULL POST](REV4_PASSED_POST!.jpg)  
+  
+![booted into DOS](REV4_BOOTED_INTO_DOS.jpg)  
+  
+![MR BIOS details](REV4_MR_BIOS.jpg)  
+
+More details to follow!  
   
 ![POST_0F](REV4_QFP_POST_0F.jpg)  
   
